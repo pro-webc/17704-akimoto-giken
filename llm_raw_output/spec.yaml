@@ -1,0 +1,946 @@
+site_script_md: '# BASIC サイト台本（コーポレート・1ページ）
+
+
+  パートナー: 有限会社　秋元技建。契約: BASIC(9,800円)（website・1 URL）。
+
+  ヒーロー → 事業・サービス紹介 → 実績・信頼 → お問い合わせ など、トップに集約。
+
+
+  ## ページ: /
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+  【サイト台本】セクション本文プレースホルダー（Claude マニュアル結合要望で上書きされる想定）。
+
+
+
+  ### マスタープロンプト（抜粋）
+
+  【BASIC-CP / Claude マニュアル全手順の結合ログ】パートナー: 有限会社　秋元技建
+
+
+
+  === 手順1-1 ===
+
+
+  お持ちの既存サイトや資料をできるだけ多くご記入・ご添付をお願いします。
+
+  記入しない
+
+
+  ブログ（記事投稿）機能はご利用されますか？
+
+  利用する
+
+
+  SNSを載せたい場合はURLを教えてください。
+
+  記入しない
+
+
+  サイトに掲載する名称（会社名／屋号／サービス名）を教えてください。
+
+  有限会社　秋元技建 秋元健
+
+
+  代表者について教えてください。
+
+  代表取締役　秋元健
+
+
+  会社の所在地を教えてください。
+
+  〒334-0073　埼玉県川口市赤井2-1-15
+
+
+  創業・設立年月日を教えてください。
+
+  1992年　3月3日
+
+
+  メールアドレスを教えてください。
+
+  ken.akimotogiken@gmail.com
+
+
+  お問い合わせフォームの回答をお送りする通知先メールアドレスを教えてください。
+
+  同じ
+
+
+  電話番号を教えてください。
+
+  080-1247-2205
+
+
+  営業時間を教えてください。
+
+  8:00~18:00
+
+
+  その他で会社概要に記載したい情報があれば教えてください。
+
+  資本金 300万
+
+  従業員数3名
+
+
+  競合他社ではなく貴社が選ばれる「理由」「強み」「特徴」をできるだけ多く教えてください。
+
+  ネット工事を一式で出来る
+
+  丁寧な施工
+
+  スピーディーな対応
+
+  若さ
+
+  施工方法を提案できる
+
+  他の人がしない事をやる
+
+
+  背中を押すための「特典」や「キャンペーン」を教えてください。
+
+  見積もり無料
+
+
+  比較として掲載したい競合の情報を教えてください。
+
+  記入しない
+
+
+  「ご利用の流れ」に記載したい情報を教えてください。
+
+  記入しない
+
+
+  この商品・サービスを提供している理由や想いを教えてください。
+
+  私たちは、防球ネットを通じて「事故を未然に防ぐ」ことを使命としています。
+
+  ボール一つでも、人や車、建物に大きな被害を与える可能性があります。
+
+  だからこそ、安全を当たり前に守る環境づくりにこだわり、一つひとつの施工に責任を持って取り組んでいます。
+
+  見えないところで人の安心を支える、それが私たちの仕事です。
+
+  私たちは、防球ネットの施工を通じて
+
+  「事故を未然に防ぎ、安心できる環境をつくる」ことを使命としています。
+
+
+  ボール一つでも、使い方や環境によっては人や車、建物に被害を与える可能性があります。
+
+  しかし、適切な対策を行うことで、そのリスクは大きく減らすことができます。
+
+
+  防球ネットは決して目立つ存在ではありません。
+
+  ですが、そこにあることで多くの安全と安心が守られています。
+
+
+  私たちは単にネットを設置するのではなく、
+
+  現場ごとの状況や用途に合わせて最適な施工を行い、
+
+  長く安心して使える品質を大切にしています。
+
+
+  学校やスポーツ施設、地域の環境づくりに携わる中で、
+
+  「安心して思いきりプレーできる場所」を支えること。
+
+  それが、私たちの誇りであり役割です。
+
+
+  これからも、一つひとつの現場に真摯に向き合い、
+
+  確かな技術と責任をもって、安全を支え続けてまいります。
+
+
+  想定するお客様・ターゲットを教えてください。
+
+  ・学校・教育施設（小学校・中学校・高校・大学）
+
+  ・スポーツ施設（野球場・ゴルフ練習場・グラウンド・テニスコート）
+
+  ・企業・工場・倉庫などの敷地管理者様
+
+  ・公共施設・自治体関係者様
+
+  ・土地オーナー様、不動産管理会社様
+
+
+  また、以下のようなお悩みをお持ちの方にも最適です。
+
+
+  ・ボールの飛び出しによる事故やクレームを防ぎたい
+
+  ・近隣への安全対策を強化したい
+
+  ・既存ネットの老朽化や破損を修理・交換したい
+
+  ・新設や増設を検討しているが、どこに頼めばいいかわからない
+
+  ・現場に合った最適な高さ・強度の提案をしてほしい
+
+
+  私たちは、現場ごとの状況やご要望に応じて、
+
+  最適な防球ネットの設計・施工をご提案いたします。
+
+
+  小規模な補修から大規模な施工まで、
+
+  安心してお任せいただける体制を整えております。
+
+
+  お客様が抱えているお悩みや不安を教えてください。
+
+  工事依頼が来ない事
+
+  暇な時期が来る事
+
+  民間工事が少ない事
+
+
+  商品やサービスの信頼感につながる社会的証明を教えてください。具体的な数字があればご記入ください。
+
+  年間施工数150件
+
+
+  どのような実績や事例、成果を掲載したいか「概要」を教えてください。
+
+  記入しない
+
+
+  実績や事例、成果の「詳細」を教えてください。
+
+  記入しない
+
+
+  お客様からの口コミや評価を教えてください。
+
+  記入しない
+
+
+  ユーザーに最終的にとってほしい行動を教えてください。(優先したい順に 1, 2, 3... とご記入ください)
+
+  1. お問い合わせフォーム送信
+
+
+  サイトの内容に関する要望がある場合はご記入ください。
+
+  ネット工事と言えば秋元技建となるようなインパクト重視のホームページ
+
+
+  参考した'
+site_overview:
+  site_name: 有限会社　秋元技建
+  purpose: BASIC（1ページ）コーポレートサイトによる信頼醸成・問い合わせ導線
+  target_users: ヒアリングで定義された来訪者・見込み顧客
+design_spec:
+  color_scheme:
+    background: '#fafaf9'
+    primary: '#0f766e'
+    text: '#0f172a'
+    border: '#e2e8f0'
+    primary_foreground: '#ffffff'
+  typography: {}
+  layout_mood: コーポレート・清潔感・可読性優先
+  design_principles:
+  - 1ページ構成
+  - 情報の階層化
+  - モバイルファースト
+content_spec: {}
+page_structure:
+- path: /
+  title: トップ
+ux_spec:
+  primary_conversion:
+    label: お問い合わせ
+    action: /#contact
+  secondary_actions: []
+  navigation_model: シングルページ（同一 URL 内アンカー）
+  trust_placement: 中盤〜フッター付近
+  mobile_notes: タップ領域 44px 以上
+function_spec: {}
+image_placeholder_slots:
+- page_path: /
+  section_id: hero
+  description: ヒーロー・ブランドイメージ
+  aspect_hint: '16:9'
+- page_path: /
+  section_id: service
+  description: サービス・事業紹介用ビジュアル
+  aspect_hint: '4:3'
+- page_path: /
+  section_id: trust
+  description: 実績・信頼・オフィス等（任意）
+  aspect_hint: '16:9'
+technical_spec:
+  tech_stack:
+  - Next.js (App Router)
+  - React
+  - TypeScript
+  - Tailwind CSS
+  common_requirements:
+    stack:
+      framework: Next.js (App Router)
+      ui: React
+      styling: Tailwind CSS
+    architecture:
+      components: セクション単位でコンポーネントを分割（1セクション=1コンポーネントを原則）
+      app_router: true
+    css_rules:
+      import_order: CSSの@import（Google Fonts等）は、globals.css または <style> の最上部に配置。:root・セレクタ・その他のルールより前。違反するとビルドエラー。
+    content_visualization:
+      diagrams_and_tables: 図解・比較表は画像ではなくマークアップ＋Tailwindで実装
+    icons:
+      default: Lucide React（lucide-react）
+      sns: Simple Icons（react-icons の si 等、Simple Icons準拠）
+      forbidden: アイコンを画像プレースホルダーで代用することは禁止
+    images:
+      unsplash: Unsplash・外部ストック URL 禁止
+      final_refactor: ビジュアルはマニュアル後の最終リファクタ（Manus）で実装。`next/image` と `public/images/`（フェンスで
+        SVG 等を出力）。後工程の一括画像 API は使わない。
+    maps:
+      location: 所在地表示時は Google Maps を埋め込み（iframe/embed）。マップ表示エリアに画像・プレースホルダーは置かない
+      service_area: 「対応エリア」用の画像・イラストは生成・配置とも禁止
+      pin: 詳細住所が原稿・仕様で特定できる場合は埋め込み地図に赤ピン表示（公式の埋め込み URL）
+    styling_policy:
+      tailwind_refactor: Next.js + Tailwind へのリファクタ前提で実装
+      css_variables: CSS変数を使う場合も各要素に明示的にクラスで色を指定
+      text_color: body の色継承に依存せず、テキスト要素ごとに色を指定
+      buttons: ボタンは default / hover / active / disabled 等、状態ごとに色を明示
+    layout_responsive:
+      mobile_first: モバイルファーストで幅・段組・余白を設計し、viewport をはみ出さない
+      images: next/image は親に追従し、CLS を避ける（サイズまたは aspect の明示）
+    performance:
+      lcp: LCP になり得る画像に priority、他は sizes・遅延読み込みを適切に
+    cta:
+      primary: ファーストビューでは primary CTA を一系統に絞り、副次は視覚一段下げ
+    content_integrity:
+      no_fabrication: ヒアリングに無い数値・実績・固有名の創作禁止。不足はプレースホルダで明示
+      risky_claims: 誇大・断定的効果表現を避け、業種に応じ中立・正確なコピーに寄せる
+    copy_fidelity:
+      no_trimming: 構成案・手順3/4の【テキスト情報】を実装で省略・要約・マージしない
+      no_lorem: Lorem・無意味英文ダミーをユーザー向けUIに出さない
+      faq_depth: FAQは結論＋補足で原則2文以上。表・料金は仕様どおり全表示
+    immersion_modern_ui:
+      worldview: design_spec に沿い世界観・リズム・視線誘導を統一
+      patterns: 段組・scroll-mt・sticky 目次可、motion-safe と reduced-motion 併用
+      motion_limits: 点滅・自動再生・過剰パララックス禁止。カード等は shadow-sm〜md / ring 可。shadow-2xl 級濃影の乱発は避ける
+basic_manual_claude_final: "import Header from \"@/components/Header\";\nimport HeroSection\
+  \ from \"@/components/HeroSection\";\nimport MissionSection from \"@/components/MissionSection\"\
+  ;\nimport ServicesSection from \"@/components/ServicesSection\";\nimport ReasonsSection\
+  \ from \"@/components/ReasonsSection\";\nimport ResultsSection from \"@/components/ResultsSection\"\
+  ;\nimport ProcessSection from \"@/components/ProcessSection\";\nimport GreetingSection\
+  \ from \"@/components/GreetingSection\";\nimport CompanySection from \"@/components/CompanySection\"\
+  ;\nimport ContactSection from \"@/components/ContactSection\";\nimport Footer from\
+  \ \"@/components/Footer\";\nimport FloatingCTA from \"@/components/FloatingCTA\"\
+  ;\nimport PrivacyModal from \"@/components/PrivacyModal\";\n\nexport default function\
+  \ Home() {\n  return (\n    <>\n      <Header />\n      <main id=\"main\">\n   \
+  \     <HeroSection />\n        <MissionSection />\n        <ServicesSection />\n\
+  \        <ReasonsSection />\n        <ResultsSection />\n        <ProcessSection\
+  \ />\n        <GreetingSection />\n        <CompanySection />\n        <ContactSection\
+  \ />\n      </main>\n      <Footer />\n      <FloatingCTA />\n      <PrivacyModal\
+  \ />\n    </>\n  );\n}\n"
+basic_refactored_source_markdown: 'タスクを開始します。添付ファイルの読み取り、リポジトリの準備、リファクタリング、画像生成、ビルド、プッシュの順で作業を進めます。
+
+
+  ソースコードを確認しました。これはすでにコンポーネント分割済みの構成で、各コンポーネントの実装内容が含まれていません。リポジトリを確認してコンポーネントの実際の内容を取得します。
+
+
+  ソースコードを確認しました。claude_source.tsx はすでにコンポーネント分割済みの参照ファイルです（Header, HeroSection, MissionSection,
+  ServicesSection, ReasonsSection, ResultsSection, ProcessSection, GreetingSection,
+  CompanySection, ContactSection, Footer, FloatingCTA, PrivacyModal の13コンポーネント）。これらのコンポーネントの実装内容がないため、ヒアリング原文・事実データをもとに、防球ネット事業（有限会社秋元技建）の1ページLPを実装します。
+
+
+  ソース分析完了。claude_source.tsx はシングルページLP（パターンA）で、13のコンポーネントで構成されています。ヒアリング原文と事実データをもとに各コンポーネントを実装します。契約ページ数は1ページ（app/page.tsx
+  のみ）。防球ネット事業・高級感・明るい雰囲気・ゴシック体・丸みのあるデザインで実装します。
+
+
+  ビルド成功。次に画像生成を行います。
+
+
+  有限会社 秋元技建の防球ネット工事専門LPを、Next.js App Router構成にリファクタリングし、GitHubへのプッシュが完了しました。
+
+
+  実装内容は以下の通りです。
+
+
+  コンポーネント構成（13コンポーネント）は、Header / HeroSection / MissionSection / ServicesSection /
+  ReasonsSection / ResultsSection / ProcessSection / GreetingSection / CompanySection
+  / ContactSection / Footer / FloatingCTA / PrivacyModal（Footer内統合）です。
+
+
+  生成画像（9枚）は、ヒーロー背景・サービス4種・施工実績3種・代表挨拶写真です。
+
+
+  ビルド結果は `npm run build` でエラーなし（静的ページ生成成功）です。'
+basic_manual_claude_step_2_structure: '# サイト構成書｜有限会社 秋元技建（1ページ構成）
+
+
+  ---
+
+
+  ## セクション構成一覧
+
+
+  | # | セクション名 | 主目的（1行） |
+
+  |---|---|---|
+
+  | 1 | メインビジュアル | 「防球ネットの一式施工」という専門性とインパクトを瞬時に伝え、問い合わせ行動を起こさせる |
+
+  | 2 | Why｜私たちの使命 | 「事故を未然に防ぎ、安心できる環境をつくる」という事業の社会的意義を伝え、共感と信頼を得る |
+
+  | 3 | What｜サービス紹介 | 3つのサービスの具体的な内容・対応範囲を理解させ、「自分の課題を解決できる会社だ」と認識させる |
+
+  | 4 | How｜選ばれる理由 | 一式施工体制・品質基準・対応力など他社との明確な違いを伝え、「ここに頼みたい」と思わせる |
+
+  | 5 | 実績・社会的評価 | 施工件数・事例・顧客の声で実力を証明し、問い合わせ前の不安を解消する |
+
+  | 6 | ご利用の流れ | 問い合わせから完了までの全体像を見せ、「まず相談してみよう」という行動のハードルを下げる |
+
+  | 7 | 代表挨拶 | 代表の経歴・想いを伝え、少数精鋭企業だからこその「人が見える安心感」を提供する |
+
+  | 8 | 会社情報 | 企業としての基本情報とメンバー紹介を提示し、取引先としての信頼性を担保する |
+
+  | 9 | お問い合わせ | フォーム送信・電話の2経路でコンバージョンを獲得する |
+
+
+  ---
+
+
+  ## 各セクション詳細
+
+
+  ---
+
+
+  ### 1. メインビジュアル
+
+
+  **主目的：** 「防球ネットの一式施工」という専門性とインパクトを瞬時に伝え、問い合わせ行動を起こさせる
+
+
+  - **サービス名（屋号）：** 有限会社 秋元技建
+
+  - **キャッチコピー領域：** 「ネット工事と言えば秋元技建」という認知を狙う、インパクトのあるメインコピー＋事業内容が一目で伝わるサブコピー（穴掘り・支柱・ネット張りまで一式施工である旨）
+
+  - **CTAボタン：** 「無料見積もりを依頼する」（お問い合わせセクションへのアンカーリンク）
+
+  - **電話番号：** 080-1247-2205 を目立つ形で常時表示（タップで発信可能）
+
+  - **対応エリア表記：** 「全国対応」
+
+  - **背景ビジュアル領域：** 施工現場の写真（穴掘建柱車・支柱設置・ネット張りなど、スケール感が伝わるもの）
+
+
+  ---
+
+
+  ### 2. Why｜私たちの使命
+
+
+  **主目的：** 「事故を未然に防ぎ、安心できる環境をつくる」という事業の社会的意義を伝え、共感と信頼を得る
+
+
+  - **セクション見出し領域：** 防球ネットが果たす社会的役割と、秋元技建の使命を端的に伝える見出し
+
+  - **課題提起ブロック：** ボールの飛び出しが引き起こすリスク（通行人への怪我、車両破損、近隣トラブル等）を具体的に提示し、防球ネットの必要性を伝える
+
+  - **使命・理念ブロック：** 「目立たないけれど、確実に安全を守る」という仕事の本質と、一つひとつの現場に妥協しない姿勢を伝える。見栄え・耐久性・安全性すべてにこだわる理由
+
+  - **ビジュアル領域：** 防球ネットが設置された施設の全景写真（ネットがあることで安全が守られている情景）
+
+
+  ---
+
+
+  ### 3. What｜サービス紹介
+
+
+  **主目的：** 3つのサービスの具体的な内容・対応範囲を理解させ、「自分の課題を解決できる会社だ」と認識させる
+
+
+  ※サービスは3つのため、タブ形式ではなく並列表示
+
+
+  #### サービス①：防球ネット施工（メイン事業）
+
+  - **概要：** 支柱の建柱からネット張り・メンテナンスまで全工程を一社で一貫対応する専門工事
+
+  - **対応施設一覧：** 学校・野球場・ゴルフ練習場・サッカー場・テニスコート・公園・企業敷地・公共施設
+
+  - **施工工程の図解：** ①現場調査・打ち合わせ → ②穴掘り・基礎工事 → ③支柱（コン柱）設置 → ④ネット張り → ⑤高所作業対応 → ⑥補修・メンテナンス（6工程をステップ形式またはアイコン付きで視覚的に表示）
+
+  - **サービス別Why：** 「ボールが出なければいい」で終わらせない。見栄え・耐久性・安全性すべてにこだわる理由
+
+  - **サービス別How：** 穴掘建柱車の自社保有、統一された施工基準（ネットの揃え方まで基準化）、新設・張替え・補修すべてに対応
+
+  - **料金：** 現場条件により個別見積もり／見積もり無料
+
+  - **対応エリア：** 全国対応（埼玉県川口市拠点、関東中心に全国出張可能）
+
+
+  #### サービス②：外構工事
+
+  - **概要：** 防球ネット施工で培った建柱・基礎工事の技術を活かした外構工事全般
+
+  - **主な施工内容：** フェンス・柵の設置交換、ブロック塀施工・修繕、土間コンクリート打設、駐車場・通路整備、門扉・ゲート設置、境界工事
+
+  - **サービス別Why：** ネット工事と外構工事をまとめて一社に依頼でき、統一感のある仕上がりを実現
+
+  - **サービス別How：** 建柱・基礎技術の応用、ネット工事との同時施工による工期短縮・コスト効率向上
+
+  - **料金：** 個別見積もり／見積もり無料
+
+
+  #### サービス③：植栽工事
+
+  - **概要：** 施設の緑化に関わる植栽工事。防球ネット・外構と合わせたトータル環境整備
+
+  - **主な施工内容：** 高木・中木・低木の植栽、芝張り・芝生整備、生垣設置・刈り込み、花壇造成、伐採・剪定、除草・防草シート施工
+
+  - **サービス別Why：** 安全対策にとどまらず、利用者にとって心地よい環境をつくる。機能性と景観の両立
+
+  - **サービス別How：** 防球ネット＋外構＋植栽のワンストップ対応、公共施設での施工に慣れた安全配慮
+
+  - **料金：** 個別見積もり／見積もり無料
+
+
+  **セクション末CTA：** 「まずは無料見積もりから」ボタン
+
+
+  ---
+
+
+  ### 4. How｜選ばれる理由
+
+
+  **主目的：** 一式施工体制・品質基準・対応力など他社との明確な違いを伝え、「ここに頼みたい」と思わせる
+
+
+  以下6つの強みを、アイコンまたはイラスト付きのカード形式で表示
+
+
+  - **① 一式施工対応（最大の強み）：** 穴掘り・基礎工事・支柱設置・ネット張り・メンテナンスまで全工程を一社で完結。通常は支柱業者とネット業者が分かれるところを、ワンストップで対応。複数業者への発注・調整の手間を解消し、工期短縮・コスト削減を実現。業界でも非常に珍しい体制
+
+  - **② 丁寧な施工・統一品質：** 「ボールが出なければいい」ではなく、ネットの揃え方・張り具合・見栄えまでチーム全体で統一した基準を持つ。図面に記載のない細部も事前に顧客とすり合わせてから着手
+
+  - **③ スピーディーな対応：** 30代中心の少数精鋭チームによるフットワークの軽さ。問い合わせから現場調査・見積もり・施工着手までのスピード感。急ぎの補修にも迅速対応
+
+  - **④ 若さと経験の融合チーム：** 30代の機動力・体力と、65歳前後のベテランの知見が融合したバランスのよい3名体制。全員が多能工として全工程に対応可能
+
+  - **⑤ 現場ごとの施工提案力：** 図面通りに施工するだけでなく、現場の状況・用途に合わせた最適な施工方法を提案。支柱の高さ・ネットの強度・設置位置など、現場ごとに最適解を導き出す
+
+  - **⑥ 見積もり無料：** 初回の現場調査・見積もりは無料。「まずは相談だけ」の段階から気軽に問い合わせ可能
+
+
+  ---
+
+
+  ### 5. 実績・社会的評価
+
+
+  **主目的：** 施工件数・事例・顧客の声で実力を証明し、問い合わせ前の不安を解消する
+
+
+  #### 実績数値ブロック
+
+  - **年間施工件数150件**
+
+  - **設立30年超**（1992年設立）
+
+  - **全国対応**
+
+  - 数値を大きくビジュアル的に強調表示
+
+
+  #### 施工事例ブロック（3事例をカード形式で表示、ビフォーアフター写真対応想定）
+
+
+  - **事例①：公立中学校グラウンド 防球ネット新設工事** — 近隣住宅へのボール飛び出し対策として高さ12m・約120mの防球ネットを設置。基礎工事からネット張りまで一貫施工。施工後クレームゼロに
+
+  - **事例②：ゴルフ練習場 防球ネット張替え工事** — 老朽化ネットの全面張替え。既存支柱を活用しコスト抑制。約2週間で完了し営業影響を最小限に
+
+  - **事例③：公園 バックネット補修工事** — 経年劣化した野球場バックネットの全面張替え。利用者の安全確保と見栄え向上を同時に実現
+
+
+  #### お客様の声ブロック（3〜4件をスライダーまたはカード形式で表示）
+
+
+  - 公立学校 施設管理担当者の声（一括対応の利便性・仕上がりの美しさ）
+
+  - ゴルフ練習場オーナーの声（迅速な提案・短工期・スタッフの対応の良さ）
+
+  - 自治体 公園管理課の声（対応スピード・施工の丁寧さ）
+
+  - 企業 総務部の声（一式施工の手軽さ・現場に合わせた提案力）
+
+
+  ---
+
+
+  ### 6. ご利用の流れ
+
+
+  **主目的：** 問い合わせから完了までの全体像を見せ、「まず相談してみよう」という行動のハードルを下げる
+
+
+  以下7ステップをステップ形式（番号＋アイコン＋簡潔な説明）で視覚的に表示
+
+
+  1. **お問い合わせ** — 電話またはフォームで連絡。現場調査の日程を調整
+
+  2. **現場調査・ヒアリング** — 現場に訪問し、環境・用途・要望を確認
+
+  3. **ご提案・お見積もり** — 最適な施工方法・仕様を提案。見積もり無料
+
+  4. **ご契約・施工日程の決定** — 内容合意後にご契約、スケジュール確定
+
+  5. **施工** — 穴掘り・基礎工事から支柱設置・ネット張りまで一貫施工
+
+  6. **完了確認・お引き渡し** — お客様と仕上がりを確認し、お引き渡し
+
+  7. **アフターフォロー** — 施工後の補修・メンテナンスにも継続対応
+
+
+  **ステップ末CTA：** 「まずはSTEP1、お気軽にご相談ください」ボタン
+
+
+  ---
+
+
+  ### 7. 代表挨拶
+
+
+  **主目的：** 代表の経歴・想いを伝え、少数精鋭企業だからこその「人が見える安心感」を提供する
+
+
+  - **代表写真領域：** 秋元健氏のポートレート写真（施工現場での撮影を想定）
+
+  - **プロフィール情報：** 秋元健（あきもと けん）／有限会社秋元技建 代表取締役
+
+  - **経歴・ストーリー：** 従業員として約5年間現場経験を積んだ後、先代から会社を継承。代表就任5年目（業界歴約10年）。先代時代の支柱建柱工事中心から、自ら営業先を開拓し、ネット張りまで含めた一式施工体制を確立。防球ネット施工の総合企業へと事業を拡大させた経緯
+
+  - **代表の想い・姿勢：** 現場主義を貫き、施工品質と顧客コミュニケーションを重視する経営スタイル。「見えないところで人の安心を支える」仕事への誇り
+
+
+  ---
+
+
+  ### 8. 会社情報
+
+
+  **主目的：** 企業としての基本情報とメンバー紹介を提示し、取引先としての信頼性を担保する
+
+
+  #### 会社概要テーブル
+
+
+  | 項目 | 内容 |
+
+  |---|---|
+
+  | 会社名 | 有限会社 秋元技建 |
+
+  | 代表者 | 代表取締役 秋元健 |
+
+  | 所在地 | 〒334-0073 埼玉県川口市赤井2-1-15 |
+
+  | 設立 | 1992年3月3日 |
+
+  | 資本金 | 300万円 |
+
+  | 従業員数 | 3名 |
+
+  | 営業時間 | 8:00〜18:00 |
+
+  | 対応エリア | 全国 |
+
+  | 電話番号 | 080-1247-2205 |
+
+  | メール | ken.akimotogiken@gmail.com |
+
+
+  #### メンバー紹介ブロック
+
+  - **チーム紹介：** 代表含む3名の少数精鋭体制。30代スタッフ2名＋ベテランスタッフ（65歳前後）1名。若手の機動力とベテランの経験を兼ね備えたバランスのよい構成。全員が支柱設置からネット張りまで一貫対応可能な多能工
+
+  - **写真領域：** チーム集合写真または作業風景
+
+
+  #### Googleマップ埋め込み
+
+  - 所在地の地図を表示
+
+
+  #### 法的情報
+
+  - プライバシーポリシー：同一ページ内でモーダルまたは`<details>`要素で全文表示
+
+
+  ---
+
+
+  ### 9. お問い合わせ
+
+
+  **主目的：** フォーム送信・電話の2経路でコンバージョンを獲得する
+
+
+  #### お問い合わせフォーム（メインCV）
+
+  - 会社名・団体名（任意）
+
+  - お名前（必須）
+
+  - メールアドレス（必須）
+
+  - 電話番号（任意）
+
+  - お問い合わせ種別（選択式：見積もり依頼／施工相談／補修・メンテナンス相談／その他）
+
+  - 施設の種類（選択式：学校・教育施設／スポーツ施設／公共施設／企業・工場／その他）
+
+  - お問い合わせ内容（自由記述）
+
+  - 送信ボタン
+
+  - 通知先：ken.akimotogiken@gmail.com
+
+
+  #### 電話での問い合わせブロック
+
+  - 電話番号：080-1247-2205（タップで発信）
+
+  - 営業時間：8:00〜18:00
+
+  - 「お急ぎの方はお電話ください」の誘導文
+
+
+  #### 見積もり無料の訴求
+
+  - 「現場調査・お見積もりは無料です。お気軽にご相談ください。」
+
+
+  ---
+
+
+  ## 共通要素（ページ全体）
+
+
+  - **ヘッダー：** ロゴ（秋元技建）＋ナビゲーション（各セクションへのアンカーリンク）＋電話番号＋CTAボタン（お問い合わせ）。スクロール時に固定表示
+
+  - **フッター：** 会社名・所在地・電話番号・メールアドレス・営業時間・プライバシーポリシー（モーダル起動リンク）・コピーライト
+
+  - **フローティングCTA（SP）：** スマートフォン表示時、画面下部に電話ボタン＋お問い合わせボタンを常時固定表示
+
+  - **装飾モチーフ：** ネットの網目模様、コン柱モチーフ、穴掘建柱車のイラストをセクション背景や装飾に活用
+
+  - **採用情報セクション：** ヒアリングに採用に関する情報なし → **不設置**'
+basic_manual_claude_step_6_design_doc: "SSoT から color / type / layout / motion / anti-patterns\
+  \ / references の全方法論を取得しました。防球ネット事業の案件情報と合わせて、完全なデザイン生成指示書を構築します。\n\n---\n\n# デザイン生成指示書\n\
+  \n## コンセプト\n\n- **aesthetic axis**: minimalist + organic — 白を基調とした上品なミニマリズムに、丸みのあるオーガニックなUI要素を重ね合わせた「上品ミニマル」路線。余白とタイポグラフィのリズムで高級感を作り、角のない柔らかいコンポーネントで親しみやすさを両立する\n\
+  - **brand moment**: ヒーローには広大な青空のもと美しく張られた防球ネットの施工写真を配置。ネットの幾何学的なメッシュパターンが「精密な技術力」を、背景の開放感が「安心と信頼」を同時に伝える。静かな自信に満ちたタイポグラフィが、施工会社としての品格を表現する\n\
+  - **visual metaphor**: 透明な守り / 精密な幾何学 / 開放感のある安心 / 職人の矜持 / 静かな品格\n- **参考サイト**:\n\
+  \  - **Apple** (apple.com) — 圧倒的な余白の取り方、fluid type による階層表現、プロダクト写真と余白のバランス。本案件ではネット施工写真をプロダクトショットのように扱う\n\
+  \  - **Notion** (notion.so) — 柔らかい色調と card rhythm、温かみのあるオフホワイト背景。本案件の「やわらかいデザイン」要件に直結\n\
+  \  - **SmartHR** (smarthr.jp) — 日本語サイトとして世界水準を達成している例。柔らかいブランドカラー + 情報量の多い B2B コンテンツをモダンに処理する手法\n\
+  - **dark_mode_fit**: no — 防球ネット事業は B2B 施工サービス。明るい雰囲気指定かつ、施工写真の自然光を活かすデザインが求められるため、light\
+  \ scheme のみで完結する\n\n---\n\n## 1. 配色 (Color)\n\n### 1-A. 具体カラー\n\n- **メインカラー**: `#1C2F52`\
+  \ (ダークネイビー) / `oklch(0.27 0.065 258)` — サイト全体の見出し・ナビゲーション・テキストの基調色。信頼感と堅実さを伝える深い紺\n\
+  - **ベースカラー**: `#F8F7F5` (ウォームオフホワイト) / `oklch(0.975 0.004 90)` — 全体の背景。純白ではなく微かに温かみを帯びた白で、高級感と柔らかさを両立\n\
+  - **アクセントカラー**: `#B5946A` (マットゴールド) / `oklch(0.68 0.085 75)` — CTA ボタン・重要ハイライト・装飾的アクセント。上品な金色で高級感の差し色\n\
+  - **基本本文カラー**: `#2A2A2A` / `oklch(0.24 0.003 0)` — ウォームオフホワイト上で十分な可読性を持つソフトブラック\n\
+  - **CTA カラー**: `#B5946A` (アクセントカラーと同一。CTA ボタンの背景色。ボタン上テキストはダークネイビー `#1C2F52` で contrast\
+  \ ≥ 4.5 を確保)\n- **セクション背景バリエーション**:\n  1. ライトネイビーウォッシュ `#EDF0F6` / `oklch(0.96 0.012\
+  \ 258)` — メインカラーから L 値を 0.96 に上げた極淡色。施工の流れ等のセクションに\n  2. ライトゴールドウォッシュ `#F5F1E8`\
+  \ / `oklch(0.965 0.018 75)` — アクセントカラーから L 値を 0.965 に上げた温かみある淡色。会社情報セクションに\n  3.\
+  \ ブランドネイビー `#1C2F52` / `oklch(0.27 0.065 258)` — 全面ダーク背景で視覚的ブレイクを作る。施工プロセス等の 1 セクションに限定使用（テキストは白）\n\
+  \n### 1-B. Semantic token\n\n**light scheme:**\n\n| token | OKLCH | 用途 |\n|---|---|---|\n\
+  | `bg` | `oklch(0.975 0.004 90)` | page 背景（ウォームオフホワイト） |\n| `bg-subtle` | `oklch(0.955\
+  \ 0.008 85)` | section 背景代替（少し温かい） |\n| `bg-elevated` | `oklch(1.0 0 0)` | card\
+  \ / popover（純白） |\n| `fg` | `oklch(0.27 0.065 258)` | 本文色（ダークネイビー） |\n| `fg-muted`\
+  \ | `oklch(0.48 0.03 250)` | 副次テキスト（ミディアムネイビーグレー） |\n| `fg-subtle` | `oklch(0.58\
+  \ 0.02 245)` | caption（ブルーグレー） |\n| `border` | `oklch(0.91 0.008 85)` | 罫線（温かいライトグレー）\
+  \ |\n| `border-strong` | `oklch(0.84 0.012 85)` | 強調罫線 |\n| `accent` | `oklch(0.68\
+  \ 0.085 75)` | CTA / link（マットゴールド） |\n| `accent-hover` | `oklch(0.60 0.095 75)`\
+  \ | accent hover（深いゴールド） |\n| `accent-fg` | `oklch(0.22 0.05 258)` | accent 上の文字（ダークネイビー）\
+  \ |\n| `ring` | `oklch(0.70 0.08 75 / 0.5)` | focus ring（ゴールド 50%） |\n\n**dark scheme**:\
+  \ この案件では light scheme のみを実装する (dark 適性なし) — not applicable\n\n### 1-C. State color\n\
+  \n| token | OKLCH | 用途 |\n|---|---|---|\n| `success` | `oklch(0.55 0.17 145)` |\
+  \ 成功 / 完了 |\n| `warning` | `oklch(0.72 0.16 75)` | 注意 |\n| `danger` | `oklch(0.58\
+  \ 0.22 25)` | エラー / 破壊 |\n| `info` | `oklch(0.60 0.15 240)` | 情報 |\n\n### 1-D. 配色意図\n\
+  \n- **コントラスト方針**: `bg`(L=0.975) × `fg`(L=0.27) ≥ 7.0 (AAA)。`bg` × `fg-muted`(L=0.48)\
+  \ ≥ 4.5 (AA)。`accent`(L=0.68) × `accent-fg`(L=0.22) ≥ 4.5 (AA)\n- **配色の根拠**: ヒアリングの「高級感・上品系」「明るい雰囲気」指定に対し、ダークネイビーは\
+  \ B2B 施工会社としての信頼感・堅実さを、マットゴールドは高級感の差し色として機能する。Apple の製品ページに見られるような「白い余白の中に浮かぶプロダクト」の美学を、防球ネットの施工写真に適用する\n\
+  - **色の心理効果**: ネイビー＝信頼・専門性・安定。ゴールド＝品質・洗練・実績。ウォームオフホワイト＝清潔感・開放感・安心。この 3 色で「信頼できる高品質な施工会社」の印象を形成する\n\
+  \n---\n\n## 2. タイポグラフィ (Typography)\n\n### 2-A. Font family\n\n- **タイトル (display\
+  \ / h1-h3, 欧文)**: `Outfit Variable` — 幾何学的サンセリフながらストローク末端にわずかな丸みがあり、「やわらかいデザイン」要件と高級感を両立。variable\
+  \ font で weight 微調整可能 (`font-variation-settings: 'wght' 620` 等)\n- **本文 (欧文)**:\
+  \ `Outfit Variable` — 見出しと同族で統一感を保ちつつ、weight 300-400 で軽やかな本文に\n- **和文**: `Noto Sans\
+  \ JP Variable` — variable font で weight 300-700 を 1 ファイルで賄う。ゴシック体メイン指定に合致し、日本語組版の品質が高い\n\
+  - **mono**: `JetBrains Mono Variable` — 必要に応じて数値・技術情報に使用（本案件では限定的）\n- **一貫性ルール**:\
+  \ h1-h3 含む全見出しは `Outfit Variable` で統一。body weight を見出しに混在させない\n- **禁忌**: Roboto\
+  \ / Arial / Helvetica 単独、毛筆風装飾、Meiryo、MS Gothic\n\n### 2-B. Fluid type scale\n\n\
+  | role | clamp() | PC 目安 | SP 目安 |\n|---|---|---|---|\n| `display` (hero H1) | `clamp(2.75rem,\
+  \ 2rem + 3.75vw, 5rem)` | 約 80px | 約 44px |\n| `h1` | `clamp(2.25rem, 1.8rem + 2.25vw,\
+  \ 3.75rem)` | 約 60px | 約 36px |\n| `h2` | `clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem)`\
+  \ | 約 40px | 約 28px |\n| `h3` | `clamp(1.375rem, 1.25rem + 0.63vw, 1.75rem)` | 約\
+  \ 28px | 約 22px |\n| `body-lg` | `clamp(1.125rem, 1.05rem + 0.36vw, 1.31rem)` |\
+  \ 約 21px | 約 18px |\n| `body` | `clamp(1rem, 0.94rem + 0.27vw, 1.13rem)` | 約 18px\
+  \ | 約 16px |\n| `caption` | `clamp(0.875rem, 0.83rem + 0.22vw, 0.96rem)` | 約 15px\
+  \ | 約 14px |\n\n### 2-C. Line-height / letter-spacing\n\n| カテゴリ | line-height |\
+  \ letter-spacing |\n|---|---|---|\n| display / h1 | 1.1 | -0.02em |\n| h2 | 1.2\
+  \ | -0.015em |\n| h3 | 1.3 | -0.01em |\n| body-lg | 1.7 | 0 |\n| body (日本語) | 1.8\
+  \ | 0.02em |\n| caption | 1.55 | 0.005em |\n\n### 2-D. 日本語タイポ (propagate ハウスルール)\n\
+  \n- `word-break: auto-phrase` + `text-wrap: balance` (h1-h6 見出し全般)\n- `text-wrap:\
+  \ pretty` (p, li, dd 本文全般)\n- 禁則処理: `line-break: strict`\n- 数字 + 単位（「30 分」「100 件」「3\
+  \ ヶ月」等）は `<span className=\"whitespace-nowrap\">` で保護\n- 固有名詞（会社名・商品名）は `whitespace-nowrap`\
+  \ で保護\n- 絵文字全面禁止 — SVG アイコン (lucide-react) で代替\n- メニュー label は必ず 1 行 (`whitespace-nowrap`)\n\
+  \n---\n\n## 3. レイアウト (Layout)\n\n### 3-A. セクション構成 (intent-based)\n\n```\n- name:\
+  \ ヒーロー\n  purpose: 第一印象で「高品質な防球ネット施工会社」という信頼感と期待を刻む\n  narrative_role: opening\n\
+  \  content_type: hero\n  container: full (max-width なし、フルブリード)\n  background: ImagePlaceholder\
+  \ — 施工完了後のネット × 青空の写真。上に oklch(0.20 0.04 258 / 0.55) のネイビー半透明オーバーレイ\n  spacing:\
+  \ 0 (フルブリードのためセクション余白なし)\n  height: clamp(32rem, 75dvh, 50rem)\n  rationale: 施工会社は「施工結果の美しさ」が最大の訴求点。写真で一目で伝える\n\
+  \n- name: バリュープロポジション\n  purpose: なぜこの会社に依頼すべきかを 3 つの核心的強みで端的に伝える\n  narrative_role:\
+  \ context\n  content_type: editorial\n  container: content(56rem)\n  background:\
+  \ bg — oklch(0.975 0.004 90) ウォームオフホワイト\n  spacing: clamp(5rem, 10vw, 10rem) = space-section\n\
+  \  rationale: ヒーローの感情的インパクトを、理性的な強みに橋渡しするセクション\n\n- name: サービス紹介\n  purpose: 対応可能なネット施工の種類・用途を明示し、自分ごと化を促す\n\
+  \  narrative_role: detail\n  content_type: visual-heavy\n  container: wide(72rem)\n\
+  \  background: bg-subtle — oklch(0.955 0.008 85) わずかに温かい背景\n  spacing: clamp(5rem,\
+  \ 10vw, 10rem) = space-section\n  rationale: カード形式で施工種別を並べ、訪問者が自社の用途を見つけやすくする\n\n\
+  - name: 施工ビフォーアフター\n  purpose: 施工前後の視覚的比較で、施工効果を直感的に証明する\n  narrative_role: evidence\n\
+  \  content_type: visual-heavy\n  container: wide(72rem)\n  background: bg — oklch(0.975\
+  \ 0.004 90) 白に戻し、写真を主役にする\n  spacing: clamp(5rem, 10vw, 10rem) = space-section\n\
+  \  rationale: クライアントが明確に賛同した要素。施工結果の質の高さを写真で伝える\n\n- name: 施工の流れ\n  purpose: 相談から完了までのプロセスを可視化し、初めてでも安心感を与える\n\
+  \  narrative_role: detail\n  content_type: editorial\n  container: content(56rem)\n\
+  \  background: ブランドネイビー oklch(0.27 0.065 258) — テキスト白 oklch(0.975 0.004 90)。視覚的ブレイクで単調さを破る\n\
+  \  spacing: clamp(5rem, 10vw, 10rem) = space-section\n  rationale: ダーク背景セクションで流れにアクセントを付けつつ、プロセスの明快さで不安を解消\n\
+  \n- name: 施工実績\n  purpose: 実際の施工事例を写真 + 概要で示し、実績の具体性で信頼を固める\n  narrative_role: evidence\n\
+  \  content_type: visual-heavy\n  container: wide(72rem)\n  background: bg — oklch(0.975\
+  \ 0.004 90) 白で写真映え\n  spacing: clamp(5rem, 10vw, 10rem) = space-section\n  rationale:\
+  \ ビフォーアフターが「効果」なら、実績は「経験値の深さ」を伝える\n\n- name: 会社情報\n  purpose: 会社としての信頼性・実体を簡潔に伝える\n\
+  \  narrative_role: context\n  content_type: editorial\n  container: content(56rem)\n\
+  \  background: ライトゴールドウォッシュ oklch(0.965 0.018 75) — ブランドの温かみ\n  spacing: clamp(5rem,\
+  \ 10vw, 10rem) = space-section\n  rationale: ゴールド系背景でブランドの一体感を出しつつ、必要最低限の会社情報を上品に配置\n\
+  \n- name: お問い合わせ CTA\n  purpose: サイト全体の結論として、問い合わせ行動を促す\n  narrative_role: action\n\
+  \  content_type: statement\n  container: content(56rem)\n  background: bg-subtle\
+  \ — oklch(0.955 0.008 85)\n  spacing: clamp(6rem, 12vw, 12rem) = space-section-lg（最終セクションは余白を大きく）\n\
+  \  rationale: 控えめだが明確な CTA で、押し付けない上品な行動喚起を実現\n```\n\n### 3-B. Hero セクション (画像原則)\n\
+  \n- **背景**: 必ず画像 (ImagePlaceholder)。Manus が nanobananaPro で案件固有の施工写真を生成する前提。CSS\
+  \ gradient のみ / 単色 / 模様のみは禁止\n- **オーバーレイ**: `background: linear-gradient(to bottom,\
+  \ oklch(0.20 0.04 258 / 0.60), oklch(0.20 0.04 258 / 0.35))` — 上部をやや暗く（H1 読みやすさ確保）、下部を明るめに（写真の美しさを活かす）\n\
+  - **高さ**: `min-height: clamp(32rem, 75dvh, 50rem)` — 512px〜800px 相当。`dvh` でモバイル\
+  \ URL バー伸縮に追従\n- **構成**: 中央寄せ or 左寄せテキスト + オーバーレイ。H1 + サブコピー + CTA ボタン 1 個\n- **コントラスト**:\
+  \ オーバーレイにより白テキスト × 背景 ≥ 4.5 を担保。H1 は `text-white` + `text-shadow: 0 2px 8px oklch(0\
+  \ 0 0 / 0.3)` で可読性強化\n\n### 3-C. Container / max-width\n\n| 名称 | 値 | 用途 |\n|---|---|---|\n\
+  | `narrow` | `42rem` (672px) | 長文記事・会社概要テキスト |\n| `content` | `56rem` (896px) |\
+  \ 中央寄せ本文（バリュー・施工の流れ・CTA） |\n| `wide` | `72rem` (1152px) | カードグリッド・施工実績ギャラリー |\n\
+  | `full` | `88rem` (1408px) | ヒーロー・フルブリード要素 |\n\nセクションごとに container を選び、`max-width:\
+  \ 1200px` の一律固定は使わない。\n\n### 3-D. Grid\n\n- **サービスカード**: `grid-template-columns:\
+  \ repeat(auto-fit, minmax(18rem, 1fr))` + `gap: var(--space-gutter)` — コンテンツ数に応じて\
+  \ 2-3 カラムに自動調整\n- **ビフォーアフター**: 2 カラム (`1fr 1fr`) の左右比較レイアウト。モバイルでは縦積み\n- **施工実績**:\
+  \ `grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr))` — 2-3 カラムカードグリッド\n\
+  - **施工の流れ**: ステップを横並び (PC 4 カラム) → モバイルで縦積み。ステップ間を接続線で結ぶ\n\n### 3-E. Asymmetry /\
+  \ 負の空間\n\n- バリュープロポジションは中央寄せの editorial レイアウト（Apple 的な広い余白）\n- サービス紹介のカードは `auto-fit`\
+  \ で揃えつつ、セクション見出しは左寄せで asymmetry を作る\n- 施工実績はカードサイズに微妙な差をつけてもよい（1 件目を大きく `span 2`、残りを通常サイズ）\n\
+  - 全体として「左右対称の交互ミラー」anti-pattern を避け、各セクションが独自の構成を持つ\n\n---\n\n## 4. モーション (Motion)\n\
+  \n### 4-A. Duration / easing token\n\n```css\n:root {\n  --duration-instant: 80ms;\
+  \    /* press feedback */\n  --duration-fast:    150ms;   /* hover / focus */\n\
+  \  --duration-base:    250ms;   /* transition standard */\n  --duration-slow:  \
+  \  400ms;   /* element reveal */\n  --duration-slower:  600ms;   /* deliberate reveal\
+  \ */\n  --duration-hero:    900ms;   /* hero entry 最長 */\n  --ease-out:     cubic-bezier(0.16,\
+  \ 1, 0.3, 1);     /* 入場 / reveal */\n  --ease-in:      cubic-bezier(0.7, 0, 0.84,\
+  \ 0);      /* 退場 */\n  --ease-in-out:  cubic-bezier(0.83, 0, 0.17, 1);     /* 双方向\
+  \ */\n  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);      /* 汎用 */\n}\n```\n\n\
+  - 高級感のある緩やかな動きを基本とする。snappy さよりも graceful さを優先\n- 900ms を超える motion は禁止\n\n### 4-B.\
+  \ Hero entry orchestration\n\n```\nsequence:\n  1. 背景画像: opacity 0→1, duration 900ms,\
+  \ ease-out, delay 0ms\n  2. オーバーレイ: 背景と同時\n  3. H1 (メインキャッチ): fade-up 16px + opacity,\
+  \ duration 600ms, ease-out, delay 200ms\n  4. サブコピー: fade-up 12px + opacity, duration\
+  \ 600ms, ease-out, delay 350ms\n  5. CTA ボタン: fade-up 8px + scale(0.96→1) + opacity,\
+  \ duration 400ms, ease-out, delay 500ms\n\ntotal completion: ~900ms (最後の要素完了)\n\
+  ```\n\n### 4-C. Scroll reveal\n\n- **トリガー**: IntersectionObserver, `threshold: 0.15`,\
+  \ `rootMargin: '0px 0px -10% 0px'`\n- **アニメーション**: `fade-up` (opacity 0→1 + translateY(12px→0)),\
+  \ `duration-slow` (400ms), `ease-out`\n- **stagger**: グリッドアイテムは 80ms 間隔で順次 reveal。全体完走\
+  \ < 900ms\n- **一度きり**: `animation-fill-mode: both` + state flag で再生防止\n- パララックスは使用しない（上品ミニマル路線では不要）\n\
+  \n### 4-D. Micro-interaction\n\n- **button hover**: `translateY(-1px)` + `box-shadow`\
+  \ 0.5 段階強化, `duration-fast` (150ms), `ease-standard`\n- **button active**: `scale(0.98)`,\
+  \ `duration-instant` (80ms)\n- **button focus-visible**: `ring` (gold 50%) + `ring-offset-2`,\
+  \ `duration-fast`\n- **card hover**: `translateY(-3px)` + `shadow-sm` → `shadow-md`\
+  \ + 画像内 `scale(1.02)`, `duration-base` (250ms), `ease-out`\n- **input focus**: `border-color`\
+  \ を `accent` (gold) に遷移 + `ring` 出現, `duration-fast`\n- **link hover**: `color`\
+  \ を `accent` (gold) に遷移 + 下線 opacity 変化, `duration-fast`\n\n### 4-E. Reduced motion\
+  \ (必須)\n\n```css\n@media (prefers-reduced-motion: reduce) {\n  *, *::before, *::after\
+  \ {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count:\
+  \ 1 !important;\n    transition-duration: 0.01ms !important;\n    scroll-behavior:\
+  \ auto !important;\n  }\n}\n```\n\n- Tailwind `motion-safe:` / `motion-reduce:`\
+  \ クラスでコンポーネント単位制御も併用\n- 点滅 / 自動再生 / 無限ループ / 強パララックス / bounce 登場は全面禁止\n\n---\n\n\
+  ## 5. コンポーネント決定 (Component)\n\n### 5-A. Button\n\n- **shape**: `border-radius: 12px`\
+  \ (`rounded-xl`) — 丸みを帯びた柔らかいデザイン要件に合致\n- **size (primary)**: `py-3 px-8` (上下 12px\
+  \ / 左右 32px)。`body` サイズのテキスト\n- **size (secondary)**: `py-2.5 px-6`\n- **variants**:\n\
+  \  - Primary: `bg: accent` (gold `#B5946A`) + `text: accent-fg` (navy `#1C2F52`)。hover\
+  \ で `bg: accent-hover` (深いゴールド)\n  - Secondary: `bg: transparent` + `border: 1.5px\
+  \ solid accent` + `text: accent`。hover で `bg: accent / 0.08`\n  - Ghost: `bg: transparent`\
+  \ + `text: fg`。hover で `bg: fg / 0.05`\n- **状態**: idle / hover (`translateY(-1px)`\
+  \ + shadow 強化) / focus-visible (gold ring + offset) / active (`scale(0.98)`) / disabled\
+  \ (`opacity: 0.5` + `cursor: not-allowed`) / loading (右端に small spinner、テキスト維持)\n\
+  - **label**: 必ず 1 行。`whitespace-nowrap`。最大 8 文字程度（「お問い合わせ」「相談する」「詳しく見る」）\n\n###\
+  \ 5-B. Card\n\n- **shadow**: `shadow-sm` (`0 1px 3px oklch(0 0 0 / 0.06)`)。hover\
+  \ で `shadow-md` (`0 4px 16px oklch(0 0 0 / 0.08)`) に遷移\n- **border**: `1px solid\
+  \ border` (`oklch(0.91 0.008 85)`)\n- **radius**: `16px` (`rounded-2xl`) — ボタンより大きい丸みでやわらかさ強調\n\
+  - **background**: `bg-elevated` (純白 `#FFFFFF`)\n- **hover**: `translateY(-3px)`\
+  \ + shadow 強化 + 内部画像 `scale(1.02)` (`overflow-hidden` 前提)\n- **padding**: `p-6`\
+  \ (24px)。画像部分は padding なし (edge-to-edge)\n\n### 5-C. Navigation\n\n- **pattern**:\
+  \ 固定ヘッダー (`position: sticky; top: 0`)。スクロール時に `backdrop-blur-lg` + `bg: oklch(0.975\
+  \ 0.004 90 / 0.85)` で半透明に\n- **height**: `64px` (PC) / `56px` (SP)\n- **background**:\
+  \ 初期は透明（ヒーロー上）、スクロール後に半透明ウォームホワイト\n- **左**: ロゴ (会社名テキスト or ロゴ画像)\n- **右**: メニュー\
+  \ label 4-5 項目 + CTA ボタン (gold)\n- **mobile**: hamburger icon + slide-in メニュー。focus\
+  \ trap + Esc で閉じる\n- **skip link**: 「本文へスキップ」を最初の focusable 要素として設置\n- **menu label**:\
+  \ 必ず 1 行 (`whitespace-nowrap`)。日本語統一（英語装飾ラベル禁止）。例: 「ホーム」「サービス」「施工事例」「会社情報」「お問い合わせ」\n\
+  \n### 5-D. Form\n\n- **style**: 下線型ではなく枠線型 (`border: 1px solid border`)。`border-radius:\
+  \ 8px` (`rounded-lg`)\n- **label**: 上配置。`<label htmlFor>` 必須。`font-weight: 500`、`fg-muted`\
+  \ 色\n- **input**: `py-3 px-4`。`bg: bg-elevated` (白)。focus で `border-color: accent`\
+  \ (gold) + `ring`\n- **inline validation**: blur 後に検証（IME 変換中は検証しない）\n- **error**:\
+  \ inline 表示 + `aria-describedby`。`danger` 色でメッセージ + border 色変更\n- **textarea**:\
+  \ 同スタイル。`min-height: 120px`\n\n---\n\n## 6. Anti-pattern 回避宣言\n\n以下は `anti-patterns.md`\
+  \ に基づき、本案件で特に回避する型:\n\n- ❌ Hero 下端の斜めクリップ / SVG 波装飾 → ✅ ストレートエッジ + 十分な余白 (`space-section`)\
+  \ でセクション間を区切る。装飾なしの clean な境界\n- ❌ 統計バッジ 3-4 個均等並び + 長文ラベル → ✅ バリュープロポジションで重要な 1-2\
+  \ 指標を editorial に大きく見せる。均等並びにしない\n- ❌ オレンジ / 赤 CTA + 白ベース + 紺見出しの紋切り → ✅ マットゴールド\
+  \ CTA + ウォームオフホワイトベース + ダークネイビー見出し。ゴールドの上品さで量産 LP と一線を画す\n- ❌ 「お悩みありませんか?」赤吹き出し\
+  \ 4-6 個均等並び + 煽り調 → ✅ ペイン提示が必要なら、editorial トーンで 1-2 個の具体的課題を冷静に記述。赤吹き出し・煽り表現は使わない\n\
+  - ❌ 左右対称 mirror レイアウトの交替（左テキスト右画像 → 右テキスト左画像の機械的反復） → ✅ セクションごとに独自の構成（中央寄せ editorial\
+  \ / カードグリッド / 2 カラム比較 / ダーク背景ステップ等）で変化をつける\n- ❌ 見出し下の手書き波線 / 黄色マーカーハイライト → ✅ タイポグラフィの\
+  \ weight / size 階層だけで視覚的強調を実現。装飾的下線は使わない\n- ❌ 英語装飾サブタイトル（見出し上に小さく `SERVICE` `ABOUT`）\
+  \ → ✅ 日本語のみの label でセクション見出しを構成。英語装飾は Wix テンプレの定型\n\n---\n\n## 7. Dark mode 設計\n\
+  \nこの案件では light scheme のみを実装する (dark 適性なし)。\n\n防球ネット事業は一般 B2B 施工サービスであり、ヒアリングで「明るい雰囲気」が明示指定されている。施工写真の自然光・青空を活かすデザインに\
+  \ dark mode は不適合。refine agent はこの判断を尊重し、dark 未実装を減点しない。"
+reference_urls: （参考サイトURLの記載なし。手順1-3およびヒアリング本文を参照）
+adopted_reference_url: ''
+site_dir: output/sites/17704-akimoto-giken

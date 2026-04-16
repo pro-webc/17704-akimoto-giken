@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit, Noto_Sans_JP } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -31,7 +32,11 @@ export default function RootLayout({
       lang="ja"
       className={`scroll-smooth ${outfit.variable} ${notoSansJP.variable}`}
     >
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <Script
+          src="/scripts/ga4-cta-tracking.js"
+          strategy="afterInteractive"
+        />{children}</body>
     </html>
   );
 }
