@@ -56,7 +56,7 @@ export default function MissionSection() {
           </div>
 
           <ScrollReveal className="lg:sticky lg:top-24">
-            <div className="rounded-card overflow-hidden">
+            <div className="rounded-card overflow-hidden max-h-[280px] lg:max-h-none">
               <ImagePlaceholder
                 alt="防球ネットが設置された学校グラウンドの全景"
                 aspectRatio="3/4"

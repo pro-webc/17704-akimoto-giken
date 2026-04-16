@@ -121,7 +121,7 @@ export default function Footer() {
             プライバシーポリシー
           </button>
           <p className="text-xs text-white/30">
-            &copy; 2025{" "}
+            &copy; 2026{" "}
             <span className="whitespace-nowrap">有限会社 秋元技建</span> All
             Rights Reserved.
           </p>

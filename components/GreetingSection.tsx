@@ -3,7 +3,7 @@ import ScrollReveal from "./ScrollReveal";
 
 export default function GreetingSection() {
   return (
-    <section id="greeting" className="bg-wash-gold py-[var(--space-section)]">
+    <section id="greeting" className="py-[var(--space-section)]">
       <div className="max-w-[56rem] mx-auto px-6">
         <ScrollReveal className="mb-12">
           <h2 className="text-fluid-h2 font-heading font-medium text-navy">
@@ -13,7 +13,7 @@ export default function GreetingSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-5 gap-10 md:gap-14 items-start">
           <ScrollReveal className="md:col-span-2">
-            <div className="rounded-card overflow-hidden">
+            <div className="rounded-card overflow-hidden max-h-[280px] md:max-h-none">
               <ImagePlaceholder
                 alt="施工現場を背景に立つ秋元健氏のポートレート"
                 aspectRatio="3/4"

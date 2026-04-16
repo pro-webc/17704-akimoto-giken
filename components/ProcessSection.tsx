@@ -145,10 +145,10 @@ export default function ProcessSection() {
         <ScrollReveal className="text-center mt-16">
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2 bg-gold text-navy px-8 py-3.5 rounded-btn text-fluid-body font-medium hover:-translate-y-1 hover:shadow-lg transition-all duration-300 active:scale-[0.98] group whitespace-nowrap"
+            className="inline-flex items-center justify-center gap-2 bg-gold text-navy px-4 sm:px-8 py-3 sm:py-3.5 rounded-btn text-sm sm:text-fluid-body font-medium hover:-translate-y-1 hover:shadow-lg transition-all duration-300 active:scale-[0.98] group whitespace-nowrap"
           >
             <span>まずはSTEP1、お気軽にご相談ください</span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform shrink-0 hidden sm:block" />
           </a>
         </ScrollReveal>
       </div>

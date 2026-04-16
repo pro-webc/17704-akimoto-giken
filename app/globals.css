@@ -102,6 +102,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* === Focus-visible for keyboard navigation === */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid oklch(0.70 0.08 75 / 0.5);
+  outline-offset: 2px;
+}
+
 /* === Reduced motion === */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

@@ -92,18 +92,31 @@ export default function ResultsSection() {
           </p>
         </ScrollReveal>
 
-        {/* 実績数値 */}
+        {/* 実績数値 — editorial hierarchy (hero stat + secondary) */}
         <ScrollReveal className="mb-20">
-          <div className="flex flex-col md:flex-row justify-center gap-8 md:gap-16">
-            {stats.map((stat, i) => (
+          <div className="text-center mb-10">
+            <span className="block font-heading text-7xl md:text-8xl font-medium text-navy tracking-tight">
+              {stats[0].value}
+              <span className="text-gold text-2xl md:text-3xl ml-1">
+                {stats[0].unit}
+              </span>
+            </span>
+            <span className="text-ink-muted text-fluid-body mt-2 block">
+              {stats[0].label}
+            </span>
+          </div>
+          <div className="flex justify-center gap-12 md:gap-16">
+            {stats.slice(1).map((stat, i) => (
               <div key={i} className="text-center">
-                <span className="block font-heading text-5xl md:text-6xl font-medium text-navy tracking-tight">
+                <span className="block font-heading text-3xl md:text-4xl font-medium text-navy tracking-tight">
                   {stat.value}
-                  <span className="text-gold text-xl md:text-2xl ml-1">
-                    {stat.unit}
-                  </span>
+                  {stat.unit && (
+                    <span className="text-gold text-sm md:text-base ml-0.5">
+                      {stat.unit}
+                    </span>
+                  )}
                 </span>
-                <span className="text-ink-muted text-fluid-caption mt-2 block">
+                <span className="text-ink-muted text-fluid-caption mt-1 block">
                   {stat.label}
                 </span>
               </div>

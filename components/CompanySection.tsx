@@ -105,7 +105,7 @@ export default function CompanySection() {
             {members.map((member, i) => (
               <ScrollReveal key={member.name} stagger={i + 1}>
                 <div className="bg-surface-elevated rounded-card border border-line shadow-soft overflow-hidden text-center">
-                  <div className="aspect-square overflow-hidden">
+                  <div className="h-[240px] md:aspect-square md:h-auto overflow-hidden">
                     <ImagePlaceholder
                       alt={member.imageAlt}
                       aspectRatio="1/1"
