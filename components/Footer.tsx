@@ -1,88 +1,131 @@
-import { MapPin, Phone } from "lucide-react";
+"use client";
+
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
 const navItems = [
-  { label: "特徴", href: "#value" },
-  { label: "事業内容", href: "#services" },
-  { label: "施工実績", href: "#works" },
-  { label: "企業情報", href: "#company" },
+  { label: "私たちの使命", href: "#mission" },
+  { label: "サービス紹介", href: "#services" },
+  { label: "選ばれる理由", href: "#reasons" },
+  { label: "実績紹介", href: "#results" },
+  { label: "ご利用の流れ", href: "#process" },
+  { label: "代表挨拶", href: "#greeting" },
+  { label: "会社情報", href: "#company" },
+  { label: "お問い合わせ", href: "#contact" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-navy text-white pt-24 pb-12">
-      <div className="max-w-[72rem] mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-        <div className="md:col-span-2">
-          <div className="font-heading font-medium tracking-[0.12em] text-xl mb-6">
-            秋元技研
-          </div>
-          <p className="text-white/55 text-sm leading-loose max-w-sm">
-            高度な構造計算と熟練の職人技で、あらゆる環境に最適化された防球ネットシステムを構築します。
-          </p>
-        </div>
-
-        <div>
-          <h4 className="text-white/35 text-xs font-medium tracking-wider mb-6">
-            メニュー
-          </h4>
-          <ul className="space-y-4">
-            {navItems.map((item) => (
-              <li key={item.href}>
+    <footer className="bg-navy text-white pt-20 pb-28 md:pb-12">
+      <div className="max-w-[72rem] mx-auto px-6 lg:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          {/* Company info */}
+          <div className="md:col-span-1">
+            <div className="font-heading font-medium text-lg mb-6 whitespace-nowrap">
+              <span className="whitespace-nowrap">有限会社 秋元技建</span>
+            </div>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3 text-sm text-white/60">
+                <MapPin
+                  className="w-4 h-4 mt-0.5 text-white/30 shrink-0"
+                  strokeWidth={1.5}
+                />
+                <span>
+                  〒334-0073
+                  <br />
+                  埼玉県川口市赤井2-1-15
+                </span>
+              </li>
+              <li className="flex items-center gap-3 text-sm text-white/60">
+                <Phone
+                  className="w-4 h-4 text-white/30 shrink-0"
+                  strokeWidth={1.5}
+                />
                 <a
-                  href={item.href}
-                  className="text-sm text-white/75 hover:text-gold transition-colors whitespace-nowrap"
+                  href="tel:080-1247-2205"
+                  className="hover:text-gold transition-colors whitespace-nowrap"
                 >
-                  {item.label}
+                  080-1247-2205
                 </a>
               </li>
-            ))}
-          </ul>
+              <li className="flex items-center gap-3 text-sm text-white/60">
+                <Mail
+                  className="w-4 h-4 text-white/30 shrink-0"
+                  strokeWidth={1.5}
+                />
+                <a
+                  href="mailto:ken.akimotogiken@gmail.com"
+                  className="hover:text-gold transition-colors break-all"
+                >
+                  ken.akimotogiken@gmail.com
+                </a>
+              </li>
+              <li className="flex items-center gap-3 text-sm text-white/60">
+                <Clock
+                  className="w-4 h-4 text-white/30 shrink-0"
+                  strokeWidth={1.5}
+                />
+                <span className="whitespace-nowrap">8:00〜18:00</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Navigation */}
+          <div className="md:col-span-1">
+            <h4 className="text-white/30 text-xs font-medium tracking-wider mb-6">
+              サイトメニュー
+            </h4>
+            <ul className="space-y-3">
+              {navItems.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-white/60 hover:text-gold transition-colors whitespace-nowrap"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* CTA + Privacy */}
+          <div className="md:col-span-1">
+            <h4 className="text-white/30 text-xs font-medium tracking-wider mb-6">
+              お問い合わせ
+            </h4>
+            <a
+              href="#contact"
+              className="inline-block bg-gold text-navy px-6 py-2.5 rounded-btn text-sm font-medium hover:-translate-y-0.5 hover:shadow-lg transition-all duration-300 active:scale-[0.98] whitespace-nowrap mb-6"
+            >
+              無料見積もりを依頼する
+            </a>
+            <a
+              href="tel:080-1247-2205"
+              className="flex items-center gap-2 text-white/60 text-sm hover:text-gold transition-colors mb-8"
+            >
+              <Phone className="w-4 h-4 shrink-0" strokeWidth={1.5} />
+              <span className="whitespace-nowrap">080-1247-2205</span>
+            </a>
+          </div>
         </div>
 
-        <div>
-          <h4 className="text-white/35 text-xs font-medium tracking-wider mb-6">
-            コンタクト
-          </h4>
-          <ul className="space-y-4">
-            <li className="flex items-start gap-3 text-sm text-white/75">
-              <MapPin
-                className="w-4 h-4 mt-0.5 text-white/35 shrink-0"
-                strokeWidth={1.5}
-              />
-              <span>
-                東京都千代田区丸の内1-2-3
-                <br />
-                秋元ビル1F
-              </span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-white/75">
-              <Phone
-                className="w-4 h-4 text-white/35 shrink-0"
-                strokeWidth={1.5}
-              />
-              <span className="whitespace-nowrap">03-0000-0000</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div className="max-w-[72rem] mx-auto px-6 lg:px-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-        <div className="flex gap-6">
-          <a
-            href="#"
-            className="text-xs text-white/35 hover:text-white transition-colors"
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+          <button
+            type="button"
+            className="text-xs text-white/30 hover:text-white transition-colors cursor-pointer"
+            onClick={() =>
+              typeof window !== "undefined" &&
+              window.dispatchEvent(new Event("open-privacy-modal"))
+            }
           >
             プライバシーポリシー
-          </a>
-          <a
-            href="#"
-            className="text-xs text-white/35 hover:text-white transition-colors"
-          >
-            サイトマップ
-          </a>
+          </button>
+          <p className="text-xs text-white/30">
+            &copy; 2025{" "}
+            <span className="whitespace-nowrap">有限会社 秋元技建</span> All
+            Rights Reserved.
+          </p>
         </div>
-        <p className="text-xs text-white/35 font-heading">
-          &copy; 2024 Akimoto Giken Co., Ltd.
-        </p>
       </div>
     </footer>
   );

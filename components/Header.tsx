@@ -1,13 +1,16 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { useState, useEffect, useCallback } from "react";
+import { Menu, X, Phone } from "lucide-react";
 
 const navItems = [
-  { label: "特徴", href: "#value" },
-  { label: "事業内容", href: "#services" },
-  { label: "施工実績", href: "#works" },
-  { label: "企業情報", href: "#company" },
+  { label: "私たちの使命", href: "#mission" },
+  { label: "サービス紹介", href: "#services" },
+  { label: "選ばれる理由", href: "#reasons" },
+  { label: "実績紹介", href: "#results" },
+  { label: "ご利用の流れ", href: "#process" },
+  { label: "代表挨拶", href: "#greeting" },
+  { label: "会社情報", href: "#company" },
 ];
 
 export default function Header() {
@@ -28,6 +31,17 @@ export default function Header() {
     };
   }, [menuOpen]);
 
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeMenu();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [menuOpen, closeMenu]);
+
   return (
     <>
       <a
@@ -40,26 +54,26 @@ export default function Header() {
       <header
         className={`fixed top-0 w-full z-50 transition-all duration-500 ${
           scrolled
-            ? "bg-surface/90 backdrop-blur-lg shadow-sm border-b border-line py-3"
-            : "bg-transparent border-b border-transparent py-5"
+            ? "bg-surface/90 backdrop-blur-lg shadow-sm border-b border-line py-2"
+            : "bg-transparent border-b border-transparent py-4"
         }`}
       >
-        <div className="max-w-[80rem] mx-auto px-6 md:px-12 flex justify-between items-center">
+        <div className="max-w-[88rem] mx-auto px-5 xl:px-12 flex justify-between items-center">
           <a
             href="#"
-            className={`font-heading font-medium tracking-[0.12em] text-lg z-50 transition-colors duration-300 whitespace-nowrap ${
+            className={`font-heading font-medium text-base z-50 transition-colors duration-300 whitespace-nowrap ${
               scrolled || menuOpen ? "text-navy" : "text-white"
             }`}
           >
-            秋元技研
+            <span className="whitespace-nowrap">有限会社 秋元技建</span>
           </a>
 
-          <nav className="hidden lg:flex items-center gap-10">
+          <nav className="hidden xl:flex items-center gap-5 2xl:gap-6">
             {navItems.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
-                className={`text-sm font-medium tracking-wider whitespace-nowrap transition-colors duration-300 hover:text-gold ${
+                className={`text-xs font-medium whitespace-nowrap transition-colors duration-300 hover:text-gold ${
                   scrolled ? "text-navy" : "text-white"
                 }`}
               >
@@ -67,15 +81,24 @@ export default function Header() {
               </a>
             ))}
             <a
+              href="tel:080-1247-2205"
+              className={`flex items-center gap-1.5 text-xs font-medium whitespace-nowrap transition-colors duration-300 hover:text-gold ${
+                scrolled ? "text-navy" : "text-white"
+              }`}
+            >
+              <Phone className="w-3.5 h-3.5" strokeWidth={1.5} />
+              <span className="whitespace-nowrap">080-1247-2205</span>
+            </a>
+            <a
               href="#contact"
-              className="bg-gold text-navy px-7 py-2.5 rounded-btn text-sm font-medium whitespace-nowrap hover:-translate-y-0.5 hover:shadow-lg transition-all duration-300"
+              className="bg-gold text-navy px-6 py-2 rounded-btn text-xs font-medium whitespace-nowrap hover:-translate-y-0.5 hover:shadow-lg transition-all duration-300 active:scale-[0.98]"
             >
               お問い合わせ
             </a>
           </nav>
 
           <button
-            className={`lg:hidden z-50 p-2 transition-colors ${
+            className={`xl:hidden z-50 p-2 transition-colors ${
               scrolled || menuOpen ? "text-navy" : "text-white"
             }`}
             onClick={() => setMenuOpen(!menuOpen)}
@@ -91,7 +114,7 @@ export default function Header() {
         </div>
 
         <div
-          className={`fixed inset-0 bg-surface z-40 flex flex-col items-center justify-center gap-8 transition-all duration-500 lg:hidden ${
+          className={`fixed inset-0 bg-surface z-40 flex flex-col items-center justify-center gap-5 transition-all duration-500 xl:hidden ${
             menuOpen
               ? "opacity-100 pointer-events-auto"
               : "opacity-0 pointer-events-none"
@@ -101,16 +124,24 @@ export default function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-navy text-xl font-medium tracking-wider whitespace-nowrap hover:text-gold transition-colors"
-              onClick={() => setMenuOpen(false)}
+              className="text-navy text-lg font-medium whitespace-nowrap hover:text-gold transition-colors"
+              onClick={closeMenu}
             >
               {item.label}
             </a>
           ))}
           <a
+            href="tel:080-1247-2205"
+            className="flex items-center gap-2 text-navy text-lg font-medium whitespace-nowrap"
+            onClick={closeMenu}
+          >
+            <Phone className="w-5 h-5" strokeWidth={1.5} />
+            <span className="whitespace-nowrap">080-1247-2205</span>
+          </a>
+          <a
             href="#contact"
-            className="bg-gold text-navy px-10 py-3 rounded-btn text-base font-medium whitespace-nowrap mt-4"
-            onClick={() => setMenuOpen(false)}
+            className="bg-gold text-navy px-10 py-3 rounded-btn text-base font-medium whitespace-nowrap mt-2 active:scale-[0.98] transition-transform"
+            onClick={closeMenu}
           >
             お問い合わせ
           </a>

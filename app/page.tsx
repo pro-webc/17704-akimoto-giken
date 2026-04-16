@@ -1,13 +1,16 @@
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
-import ValueSection from "@/components/ValueSection";
+import MissionSection from "@/components/MissionSection";
 import ServicesSection from "@/components/ServicesSection";
-import BeforeAfterSection from "@/components/BeforeAfterSection";
+import ReasonsSection from "@/components/ReasonsSection";
+import ResultsSection from "@/components/ResultsSection";
 import ProcessSection from "@/components/ProcessSection";
-import WorksSection from "@/components/WorksSection";
+import GreetingSection from "@/components/GreetingSection";
 import CompanySection from "@/components/CompanySection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import FloatingCTA from "@/components/FloatingCTA";
+import PrivacyModal from "@/components/PrivacyModal";
 
 export default function Home() {
   return (
@@ -15,15 +18,18 @@ export default function Home() {
       <Header />
       <main id="main">
         <HeroSection />
-        <ValueSection />
+        <MissionSection />
         <ServicesSection />
-        <BeforeAfterSection />
+        <ReasonsSection />
+        <ResultsSection />
         <ProcessSection />
-        <WorksSection />
+        <GreetingSection />
         <CompanySection />
         <ContactSection />
       </main>
       <Footer />
+      <FloatingCTA />
+      <PrivacyModal />
     </>
   );
 }

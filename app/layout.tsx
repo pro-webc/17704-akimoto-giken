@@ -16,9 +16,9 @@ const notoSansJP = Noto_Sans_JP({
 });
 
 export const metadata: Metadata = {
-  title: "秋元技研 | 防球ネットの設計・施工",
+  title: "有限会社 秋元技建 | 防球ネット施工・外構工事・植栽工事",
   description:
-    "高強度・高耐久の防球ネット設計・施工。スポーツ施設から学校、特殊用途まで、あらゆる環境に最適なソリューションを提供します。",
+    "穴掘り・支柱建柱・ネット張りまで一式施工で全国対応。学校・スポーツ施設・公共施設の防球ネット施工なら秋元技建にお任せください。",
 };
 
 export default function RootLayout({

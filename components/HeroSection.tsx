@@ -1,14 +1,15 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Phone } from "lucide-react";
 import ImagePlaceholder from "./ImagePlaceholder";
 
 export default function HeroSection() {
   return (
     <section
-      className="relative flex items-center justify-center overflow-hidden min-h-[clamp(32rem,75dvh,50rem)]"
+      className="relative flex items-center overflow-hidden"
+      style={{ minHeight: "clamp(32rem, 75dvh, 50rem)" }}
     >
       <div className="absolute inset-0">
         <ImagePlaceholder
-          alt="施工完了後の防球ネットと青空"
+          alt="穴掘建柱車を使って支柱を建てている施工現場"
           aspectRatio="auto"
           className="w-full h-full"
         />
@@ -22,27 +23,50 @@ export default function HeroSection() {
         }}
       />
 
-      <div className="relative z-20 text-center px-6 max-w-3xl mx-auto pt-20">
-        <h1 className="text-white font-heading font-medium text-fluid-display mb-8">
-          確かな技術で、
-          <br className="sm:hidden" />
-          <span className="whitespace-nowrap">安心を届ける</span>
-        </h1>
-        <p className="text-white/85 text-fluid-body leading-loose max-w-2xl mx-auto mb-12">
-          <span className="whitespace-nowrap">高強度・高耐久</span>
-          の防球ネット設計・施工。
-          <br className="hidden md:block" />
-          スポーツ施設から学校、特殊用途まで、
-          <br className="hidden md:block" />
-          あらゆる環境に最適なソリューションを提供します。
-        </p>
-        <a
-          href="#contact"
-          className="inline-flex items-center justify-center gap-3 bg-gold text-navy px-10 py-4 rounded-btn text-fluid-body font-medium hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 group"
+      <div className="relative z-20 w-full max-w-[56rem] mx-auto px-6 pt-32 pb-20 md:pt-36 md:pb-24">
+        <div className="inline-block mb-6 px-4 py-1.5 border border-white/30 rounded-full">
+          <span className="text-white text-fluid-caption font-medium whitespace-nowrap">
+            全国対応
+          </span>
+        </div>
+
+        <h1
+          className="text-white font-heading font-medium text-fluid-display mb-6"
+          style={{ textShadow: "0 2px 8px oklch(0 0 0 / 0.3)" }}
         >
-          <span className="whitespace-nowrap">ご相談・お見積り</span>
-          <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-        </a>
+          <span className="whitespace-nowrap">ネット工事は、</span>
+          <br />
+          <span className="whitespace-nowrap">秋元技建。</span>
+        </h1>
+
+        <p className="text-white/85 text-fluid-body-lg leading-relaxed max-w-xl mb-10">
+          穴掘り・支柱建柱・ネット張りまで、
+          <br className="hidden md:block" />
+          <span className="whitespace-nowrap">一式施工</span>で
+          <span className="whitespace-nowrap">全国対応。</span>
+        </p>
+
+        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+          <a
+            href="#contact"
+            className="inline-flex items-center justify-center gap-2 bg-gold text-navy px-8 py-3.5 rounded-btn text-fluid-body font-medium hover:-translate-y-1 hover:shadow-lg transition-all duration-300 active:scale-[0.98] group whitespace-nowrap"
+          >
+            <span>無料見積もりを依頼する</span>
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+          </a>
+          <a
+            href="tel:080-1247-2205"
+            className="flex items-center gap-3 text-white/90 hover:text-white transition-colors"
+          >
+            <Phone className="w-4 h-4 shrink-0" strokeWidth={1.5} />
+            <span className="font-heading text-lg font-medium whitespace-nowrap">
+              080-1247-2205
+            </span>
+            <span className="text-white/60 text-fluid-caption whitespace-nowrap">
+              受付 8:00〜18:00
+            </span>
+          </a>
+        </div>
       </div>
     </section>
   );
